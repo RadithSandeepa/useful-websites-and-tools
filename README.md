@@ -19,12 +19,12 @@ This repository contains a collection of websites and tools that I have found us
 - [Harpa AI](https://www.harpa.ai): AI-powered browser extension for automating workflows and retrieving content. (Summon: **Alt + A**)
 - [Humanize AI](https://www.humanizeai.pro): Converts AI-generated or robotic text into more natural, human-sounding language.
 - [Ideogram AI](https://ideogram.ai): Image generation from text prompts.
+- [LobbyClip](https://www.lobbyclip.com/): Combines two photos of friends, couples or pets into hotel-lobby duo videos, with free layout previews and paid MP4 generation.
 - [Midjourney AI](https://www.midjourney.com): Art generation from descriptions.
 - [Napkin AI](https://napkin.ai): AI-powered sketching and idea visualization from text prompts.
 - [NotebookLM](https://notebooklm.google): AI-powered research and note-taking assistant by Google, designed to summarize, organize, and analyze documents.
 - [Olovka AI](https://www.olovka.ai): AI-based paraphrasing and summarization tool to rewrite or improve academic and professional text.
 - [Perplexity AI](https://www.perplexity.ai): AI-powered search engine for quick and accurate answers.
-- [LobbyClip](https://www.lobbyclip.com/): Combines two photos of friends, couples or pets into hotel-lobby duo videos, with free layout previews and paid MP4 generation.
 - [Pictory AI](https://pictory.ai): Video editing using AI.
 - [Quillbot AI](https://quillbot.com): Paraphrasing, grammar checking, and humanizing tool for refining and naturalizing writing.
 - [Relume](https://www.relume.io): AI-powered tool that generates sitemaps, wireframes, and website content from simple text prompts, helping speed up web design workflows.
